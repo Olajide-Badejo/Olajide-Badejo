@@ -3,7 +3,7 @@
 GPU kernels, parallel numerics, and compiler backends (MSc Computational Engineering).  
 Germany. Open to relocation and remote. Available immediately for full time roles; valid work permit.
 
-[LinkedIn](https://www.linkedin.com/in/olajide-badejo) | [Website](https://olajide-badejo.github.io) | olajideayomidebadejo@gmail.com
+[LinkedIn](https://www.linkedin.com/in/olajide-badejo) | [Website](https://olajide-badejo.github.io) | [Email](mailto:olajideayomidebadejo@gmail.com) 
 
 I write performance critical systems code and measure it against the best
 baseline I can get my hands on, usually the vendor library or the hardware
