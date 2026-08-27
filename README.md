@@ -1,6 +1,6 @@
 # Olajide Badejo
 
-GPU kernels, parallel numerics, and compiler backends (MSc Computational Engineering).  
+ML/AI, GPU kernels, parallel numerics, and compiler backends (MSc Computational Engineering).  
 Germany. Open to relocation and remote. Available immediately for full time roles; valid work permit.
 
 [LinkedIn](https://www.linkedin.com/in/olajide-badejo) | [Website](https://olajide-badejo.github.io) | [Email](mailto:olajideayomidebadejo@gmail.com) 
