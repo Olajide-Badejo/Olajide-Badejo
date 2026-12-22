@@ -21,9 +21,10 @@ engineering to build the software that simulates and accelerates them.
   separate kernel with its profiler run committed.
 - [MLIR-Backend-for-an-Edge-NPU](https://github.com/Olajide-Badejo/MLIR-Backend-for-an-Edge-NPU):
   a deep learning compiler backend lowering ONNX through custom MLIR dialects to
-  a binary instruction stream for a simulated NPU. On LeNet, -O2 takes 91
-  instructions to 70, 23,421 simulated cycles to 12,710, and DRAM traffic from
-  339 KB to 177 KB, with output matching onnxruntime to 3e-8.
+  a binary instruction stream for a simulated NPU. On a small convolution, batch
+  norm and ReLU stack, -O2 takes 23 instructions to 15. When memory is tight,
+  tiling removes all three spills in an Inception block and cuts its DRAM
+  traffic by 42%.
 - [Parallel-Numerical-Library](https://github.com/Olajide-Badejo/Parallel-Numerical-Library):
   a C++23 library whose iterative solvers run unchanged over serial, OpenMP,
   threads, MPI, and CUDA backends and return bit identical results. Measured
