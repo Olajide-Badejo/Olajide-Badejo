@@ -19,7 +19,7 @@ engineering to build the software that simulates and accelerates them.
   mma.sync, ldmatrix, and swizzled shared memory, which is 90% of cuBLAS in FP16
   on the same GPU, with the tensor pipe at 83% of speed of light. Each rung is a
   separate kernel with its profiler run committed.
-- [MLIR-Backend-for-a-Simulated-Edge-NPU](https://github.com/Olajide-Badejo/MLIR-Backend-for-a-Simulated-Edge-NPU):
+- [MLIR-Backend-for-an-Edge-NPU](https://github.com/Olajide-Badejo/MLIR-Backend-for-an-Edge-NPU):
   a deep learning compiler backend lowering ONNX through custom MLIR dialects to
   a binary instruction stream for a simulated NPU. On LeNet, -O2 takes 91
   instructions to 70, 23,421 simulated cycles to 12,710, and DRAM traffic from
